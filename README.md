@@ -21,5 +21,5 @@ Ikuti langkah-langkah berikut untuk menyiapkan lingkungan (environment) sebelum 
 
 1. **Clone Repositori ini:**
    ```bash
-   git clone [https://github.com/USERNAME_ANDA/Penalaran-Komputer-Hukum-Perdata.git](https://github.com/Alfa-193/Penalaran-Komputer-Hukum-Perdata.git)
+   git clone [https://github.com/Alfa-193/Penalaran-Komputer-Hukum-Perdata.git](https://github.com/Alfa-193/Penalaran-Komputer-Hukum-Perdata.git)
    cd Penalaran-Komputer-Hukum-Perdata
