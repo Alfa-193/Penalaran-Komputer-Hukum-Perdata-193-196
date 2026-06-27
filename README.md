@@ -1,4 +1,4 @@
-
+# Proyek Penalaran Komputer - Klasifikasi Hukum Perdata
 
 Proyek ini merupakan implementasi machine learning untuk melakukan penalaran komputer dan klasifikasi pada dokumen hukum perdata (khususnya kategori Perbuatan Melawan Hukum).
 
